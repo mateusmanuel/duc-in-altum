@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1E3156"/>
+      <stop offset="100%" stop-color="#111C33"/>
+    </linearGradient>
+    <linearGradient id="gold" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F0D078"/>
+      <stop offset="50%" stop-color="#C89B3C"/>
+      <stop offset="100%" stop-color="#9E7420"/>
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" rx="112" fill="url(#bg)"/>
+  <circle cx="256" cy="214" r="118" fill="none" stroke="url(#gold)" stroke-width="5" opacity="0.28"/>
+  <!-- Three guiding stars -->
+  <path d="M256 84l14 38 38 14-38 14-14 38-14-38-38-14 38-14z" fill="url(#gold)"/>
+  <path d="M158 164l8 22 22 8-22 8-8 22-8-22-22-8 22-8z" fill="url(#gold)" opacity="0.9"/>
+  <path d="M354 164l8 22 22 8-22 8-8 22-8-22-22-8 22-8z" fill="url(#gold)" opacity="0.9"/>
+  <!-- Deep waters waves (Duc in Altum) -->
+  <path d="M92 332c38-26 76-26 114 0s76 26 114 0 76-26 100 0" fill="none" stroke="url(#gold)" stroke-width="18" stroke-linecap="round"/>
+  <path d="M126 388c32-20 64-20 96 0s64 20 96 0 54-16 68 0" fill="none" stroke="url(#gold)" stroke-width="14" stroke-linecap="round" opacity="0.72"/>
+</svg>

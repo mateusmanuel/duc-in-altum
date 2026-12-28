@@ -1,0 +1,20 @@
+# Sistema operacional e editores
+.DS_Store
+Thumbs.db
+desktop.ini
+*.swp
+*.swo
+.vscode/
+.idea/
+
+# Logs e arquivos temporários
+*.log
+tmp/
+
+# Backups pessoais exportados pelo aplicativo
+duc-in-altum-backup-*.json
+
+# Variáveis de ambiente locais (caso adicione no futuro)
+.env
+.env.local
+.env.*.local
