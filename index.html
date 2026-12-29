@@ -1,19 +1,24 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
+
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
   <meta name="theme-color" content="#1B2A4A" />
-  <meta name="description" content="Duc in Altum — Acompanhamento diário, semanal e mensal do seu plano de vida espiritual." />
+  <meta name="description"
+    content="Duc in Altum — Acompanhamento diário, semanal e mensal do seu plano de vida espiritual." />
   <title>Duc in Altum — Vida Espiritual</title>
 
   <link rel="icon" type="image/svg+xml" href="./icons/icon.svg" />
   <link rel="manifest" href="./manifest.json" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;0,700;1,500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;0,700;1,500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+    rel="stylesheet" />
   <link rel="stylesheet" href="./styles.css" />
 </head>
+
 <body>
   <!-- Cabeçalho Principal -->
   <header class="app-header">
@@ -31,19 +36,37 @@
       <!-- Navegação Desktop -->
       <nav class="desktop-nav" aria-label="Navegação principal">
         <button class="nav-btn active" data-view="today" type="button">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+            stroke-linejoin="round">
+            <polygon
+              points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2" />
+          </svg>
           <span>Hoje</span>
         </button>
         <button class="nav-btn" data-view="week" type="button">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+            stroke-linejoin="round">
+            <rect x="3" y="4" width="18" height="18" rx="2" />
+            <line x1="16" y1="2" x2="16" y2="6" />
+            <line x1="8" y1="2" x2="8" y2="6" />
+            <line x1="3" y1="10" x2="21" y2="10" />
+          </svg>
           <span>Semana</span>
         </button>
         <button class="nav-btn" data-view="month" type="button">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="3" y1="10" x2="21" y2="10"/><path d="M8 14h.01M12 14h.01M16 14h.01M8 18h.01M12 18h.01M16 18h.01"/></svg>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+            stroke-linejoin="round">
+            <rect x="3" y="4" width="18" height="18" rx="2" />
+            <line x1="3" y1="10" x2="21" y2="10" />
+            <path d="M8 14h.01M12 14h.01M16 14h.01M8 18h.01M12 18h.01M16 18h.01" />
+          </svg>
           <span>Mês</span>
         </button>
         <button class="nav-btn" data-view="evolution" type="button">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/></svg>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+            stroke-linejoin="round">
+            <polyline points="22 12 18 12 15 21 9 3 6 12 2 12" />
+          </svg>
           <span>Evolução</span>
         </button>
       </nav>
@@ -55,9 +78,24 @@
           <span class="sync-pill-text" id="syncStatusText">Conectar nuvem</span>
         </button>
 
-        <button class="icon-btn" id="themeToggleBtn" type="button" title="Alternar tema claro/escuro" aria-label="Alternar tema claro/escuro">
-          <svg id="themeIconSun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="5"/><line x1="12" y1="1" x2="12" y2="3"/><line x1="12" y1="21" x2="12" y2="23"/><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/><line x1="1" y1="12" x2="3" y2="12"/><line x1="21" y1="12" x2="23" y2="12"/><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/></svg>
-          <svg id="themeIconMoon" style="display:none" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+        <button class="icon-btn" id="themeToggleBtn" type="button" title="Alternar tema claro/escuro"
+          aria-label="Alternar tema claro/escuro">
+          <svg id="themeIconSun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+            stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="12" cy="12" r="5" />
+            <line x1="12" y1="1" x2="12" y2="3" />
+            <line x1="12" y1="21" x2="12" y2="23" />
+            <line x1="4.22" y1="4.22" x2="5.64" y2="5.64" />
+            <line x1="18.36" y1="18.36" x2="19.78" y2="19.78" />
+            <line x1="1" y1="12" x2="3" y2="12" />
+            <line x1="21" y1="12" x2="23" y2="12" />
+            <line x1="4.22" y1="19.78" x2="5.64" y2="18.36" />
+            <line x1="18.36" y1="5.64" x2="19.78" y2="4.22" />
+          </svg>
+          <svg id="themeIconMoon" style="display:none" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+            stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z" />
+          </svg>
         </button>
 
         <button class="user-pill" id="profileModalBtn" type="button" title="Gerenciar perfil e usuários">
@@ -87,18 +125,31 @@
           <div class="date-nav-bar">
             <div class="date-nav-group">
               <button class="icon-btn" id="prevDayBtn" type="button" aria-label="Dia anterior" title="Dia anterior">
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 18 9 12 15 6"/></svg>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                  stroke-linejoin="round">
+                  <polyline points="15 18 9 12 15 6" />
+                </svg>
               </button>
               <button class="date-label-btn" id="openDatePickerBtn" type="button" title="Escolher outra data">
-                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                  stroke-linecap="round" stroke-linejoin="round">
+                  <rect x="3" y="4" width="18" height="18" rx="2" />
+                  <line x1="16" y1="2" x2="16" y2="6" />
+                  <line x1="8" y1="2" x2="8" y2="6" />
+                  <line x1="3" y1="10" x2="21" y2="10" />
+                </svg>
                 <span id="selectedDateLabel">Hoje</span>
               </button>
               <input type="date" id="hiddenDatePicker" class="hidden-date-input" aria-label="Selecionar data" />
               <button class="icon-btn" id="nextDayBtn" type="button" aria-label="Próximo dia" title="Próximo dia">
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 18 15 12 9 6"/></svg>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                  stroke-linejoin="round">
+                  <polyline points="9 18 15 12 9 6" />
+                </svg>
               </button>
             </div>
-            <button class="today-jump-btn" id="jumpTodayBtn" type="button" style="display:none">Voltar para hoje</button>
+            <button class="today-jump-btn" id="jumpTodayBtn" type="button" style="display:none">Voltar para
+              hoje</button>
           </div>
 
           <!-- Faixa dos 7 dias da semana -->
@@ -122,7 +173,8 @@
               <span>Propósito ou breve nota do dia (opcional)</span>
               <span class="note-saved-hint" id="noteSavedHint">Salvo</span>
             </label>
-            <textarea id="dailyNoteInput" class="note-textarea" placeholder="Ex.: O que ajudou minha oração hoje? Qual propósito quero levar para amanhã?"></textarea>
+            <textarea id="dailyNoteInput" class="note-textarea"
+              placeholder="Ex.: O que ajudou minha oração hoje? Qual propósito quero levar para amanhã?"></textarea>
           </div>
         </div>
 
@@ -140,7 +192,8 @@
               <div class="score-ring-wrap">
                 <svg class="score-ring-svg" viewBox="0 0 120 120">
                   <circle class="score-ring-track" cx="60" cy="60" r="50" />
-                  <circle class="score-ring-fill" id="todayWeekRing" cx="60" cy="60" r="50" stroke-dasharray="314.16" stroke-dashoffset="314.16" />
+                  <circle class="score-ring-fill" id="todayWeekRing" cx="60" cy="60" r="50" stroke-dasharray="314.16"
+                    stroke-dashoffset="314.16" />
                 </svg>
                 <div class="score-ring-center">
                   <span class="score-ring-number" id="todayWeekScore">0</span>
@@ -168,7 +221,8 @@
               <div class="score-ring-wrap">
                 <svg class="score-ring-svg" viewBox="0 0 120 120">
                   <circle class="score-ring-track" cx="60" cy="60" r="50" />
-                  <circle class="score-ring-fill" id="todayMonthRing" cx="60" cy="60" r="50" stroke-dasharray="314.16" stroke-dashoffset="314.16" />
+                  <circle class="score-ring-fill" id="todayMonthRing" cx="60" cy="60" r="50" stroke-dasharray="314.16"
+                    stroke-dashoffset="314.16" />
                 </svg>
                 <div class="score-ring-center">
                   <span class="score-ring-number" id="todayMonthScore">0</span>
@@ -195,11 +249,17 @@
         </div>
         <div class="period-switcher">
           <button class="icon-btn" id="prevWeekBtn" type="button" aria-label="Semana anterior">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 18 9 12 15 6"/></svg>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+              stroke-linejoin="round">
+              <polyline points="15 18 9 12 15 6" />
+            </svg>
           </button>
           <span class="period-label" id="weekViewRangeLabel">—</span>
           <button class="icon-btn" id="nextWeekBtn" type="button" aria-label="Próxima semana">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 18 15 12 9 6"/></svg>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+              stroke-linejoin="round">
+              <polyline points="9 18 15 12 9 6" />
+            </svg>
           </button>
         </div>
       </div>
@@ -226,7 +286,8 @@
             <div class="score-ring-wrap large">
               <svg class="score-ring-svg" viewBox="0 0 120 120">
                 <circle class="score-ring-track" cx="60" cy="60" r="50" />
-                <circle class="score-ring-fill" id="weekViewRing" cx="60" cy="60" r="50" stroke-dasharray="314.16" stroke-dashoffset="314.16" />
+                <circle class="score-ring-fill" id="weekViewRing" cx="60" cy="60" r="50" stroke-dasharray="314.16"
+                  stroke-dashoffset="314.16" />
               </svg>
               <div class="score-ring-center">
                 <span class="score-ring-number" id="weekViewScore">0</span>
@@ -253,11 +314,17 @@
         </div>
         <div class="period-switcher">
           <button class="icon-btn" id="prevMonthBtn" type="button" aria-label="Mês anterior">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 18 9 12 15 6"/></svg>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+              stroke-linejoin="round">
+              <polyline points="15 18 9 12 15 6" />
+            </svg>
           </button>
           <span class="period-label" id="monthViewLabel">—</span>
           <button class="icon-btn" id="nextMonthBtn" type="button" aria-label="Próximo mês">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 18 15 12 9 6"/></svg>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+              stroke-linejoin="round">
+              <polyline points="9 18 15 12 9 6" />
+            </svg>
           </button>
         </div>
       </div>
@@ -276,9 +343,12 @@
             <span>Intensidade diária:</span>
             <div class="legend-swatches">
               <span class="legend-item"><span class="legend-box" style="background:var(--bg-page)"></span>0 ★</span>
-              <span class="legend-item"><span class="legend-box" style="background:color-mix(in srgb, var(--gold) 12%, var(--bg-surface))"></span>1 ★</span>
-              <span class="legend-item"><span class="legend-box" style="background:color-mix(in srgb, var(--gold) 24%, var(--bg-surface))"></span>2 ★</span>
-              <span class="legend-item"><span class="legend-box" style="background:color-mix(in srgb, var(--gold) 38%, var(--bg-surface))"></span>3 ★</span>
+              <span class="legend-item"><span class="legend-box"
+                  style="background:color-mix(in srgb, var(--gold) 12%, var(--bg-surface))"></span>1 ★</span>
+              <span class="legend-item"><span class="legend-box"
+                  style="background:color-mix(in srgb, var(--gold) 24%, var(--bg-surface))"></span>2 ★</span>
+              <span class="legend-item"><span class="legend-box"
+                  style="background:color-mix(in srgb, var(--gold) 38%, var(--bg-surface))"></span>3 ★</span>
             </div>
           </div>
         </div>
@@ -294,7 +364,8 @@
             <div class="score-ring-wrap large">
               <svg class="score-ring-svg" viewBox="0 0 120 120">
                 <circle class="score-ring-track" cx="60" cy="60" r="50" />
-                <circle class="score-ring-fill" id="monthViewRing" cx="60" cy="60" r="50" stroke-dasharray="314.16" stroke-dashoffset="314.16" />
+                <circle class="score-ring-fill" id="monthViewRing" cx="60" cy="60" r="50" stroke-dasharray="314.16"
+                  stroke-dashoffset="314.16" />
               </svg>
               <div class="score-ring-center">
                 <span class="score-ring-number" id="monthViewScore">0</span>
@@ -335,7 +406,8 @@
           <div class="card-header">
             <div>
               <h2 class="card-title">Evolução em Cada Ponto</h2>
-              <p class="card-subtitle" id="practicesChartSubtitle">Percentual de cumprimento por semana — clique nas etiquetas para filtrar</p>
+              <p class="card-subtitle" id="practicesChartSubtitle">Percentual de cumprimento por semana — clique nas
+                etiquetas para filtrar</p>
             </div>
           </div>
           <div class="chart-legend-pills" id="practicesChartLegend"></div>
@@ -359,19 +431,37 @@
   <!-- Navegação Mobile (Barra Inferior) -->
   <nav class="mobile-nav" aria-label="Navegação mobile">
     <button class="nav-btn active" data-view="today" type="button">
-      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+        stroke-linejoin="round">
+        <polygon
+          points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2" />
+      </svg>
       <span>Hoje</span>
     </button>
     <button class="nav-btn" data-view="week" type="button">
-      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+        stroke-linejoin="round">
+        <rect x="3" y="4" width="18" height="18" rx="2" />
+        <line x1="16" y1="2" x2="16" y2="6" />
+        <line x1="8" y1="2" x2="8" y2="6" />
+        <line x1="3" y1="10" x2="21" y2="10" />
+      </svg>
       <span>Semana</span>
     </button>
     <button class="nav-btn" data-view="month" type="button">
-      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="3" y1="10" x2="21" y2="10"/><path d="M8 14h.01M12 14h.01M16 14h.01M8 18h.01M12 18h.01M16 18h.01"/></svg>
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+        stroke-linejoin="round">
+        <rect x="3" y="4" width="18" height="18" rx="2" />
+        <line x1="3" y1="10" x2="21" y2="10" />
+        <path d="M8 14h.01M12 14h.01M16 14h.01M8 18h.01M12 18h.01M16 18h.01" />
+      </svg>
       <span>Mês</span>
     </button>
     <button class="nav-btn" data-view="evolution" type="button">
-      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/></svg>
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+        stroke-linejoin="round">
+        <polyline points="22 12 18 12 15 21 9 3 6 12 2 12" />
+      </svg>
       <span>Evolução</span>
     </button>
   </nav>
@@ -381,20 +471,27 @@
     <div class="modal">
       <div class="modal-header" style="margin-bottom:8px;">
         <div style="display:flex;align-items:center;gap:12px;">
-          <img src="./icons/icon.svg" alt="" width="44" height="44" style="border-radius:12px;box-shadow:var(--shadow-sm);" />
+          <img src="./icons/icon.svg" alt="" width="44" height="44"
+            style="border-radius:12px;box-shadow:var(--shadow-sm);" />
           <div>
             <h2 class="modal-title" id="authModalTitle" style="font-size:1.45rem;">Duc in Altum</h2>
             <p class="card-subtitle">Salve seu progresso com segurança na nuvem</p>
           </div>
         </div>
         <button class="icon-btn" id="closeAuthModalBtn" type="button" aria-label="Fechar" style="display:none">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+            stroke-linejoin="round">
+            <line x1="18" y1="6" x2="6" y2="18" />
+            <line x1="6" y1="6" x2="18" y2="18" />
+          </svg>
         </button>
       </div>
 
       <div class="auth-tabs" role="tablist">
-        <button type="button" class="auth-tab active" data-auth-mode="signup" role="tab" aria-selected="true">Criar conta</button>
-        <button type="button" class="auth-tab" data-auth-mode="signin" role="tab" aria-selected="false">Já tenho conta</button>
+        <button type="button" class="auth-tab active" data-auth-mode="signup" role="tab" aria-selected="true">Criar
+          conta</button>
+        <button type="button" class="auth-tab" data-auth-mode="signin" role="tab" aria-selected="false">Já tenho
+          conta</button>
       </div>
 
       <div class="auth-alert" id="authAlert" role="alert"></div>
@@ -402,30 +499,39 @@
       <form id="cloudAuthForm">
         <div class="form-group" id="authNameGroup">
           <label class="form-label" for="authNameInput">Seu nome</label>
-          <input type="text" id="authNameInput" class="form-input" placeholder="Ex.: Mateus, Maria, João..." maxlength="60" autocomplete="name" />
+          <input type="text" id="authNameInput" class="form-input" placeholder="Ex.: Mateus, Giovana, ..."
+            maxlength="60" autocomplete="name" />
         </div>
         <div class="form-group">
           <label class="form-label" for="authEmailInput">E-mail</label>
-          <input type="email" id="authEmailInput" class="form-input" placeholder="voce@exemplo.com" required autocomplete="email" />
+          <input type="email" id="authEmailInput" class="form-input" placeholder="voce@exemplo.com" required
+            autocomplete="email" />
         </div>
         <div class="form-group">
           <label class="form-label" for="authPasswordInput">Senha</label>
-          <input type="password" id="authPasswordInput" class="form-input" placeholder="Mínimo de 6 caracteres" required minlength="6" autocomplete="current-password" />
+          <input type="password" id="authPasswordInput" class="form-input" placeholder="Mínimo de 6 caracteres" required
+            minlength="6" autocomplete="current-password" />
         </div>
-        <button type="submit" class="btn btn-primary" id="authSubmitBtn" style="width:100%;">Criar conta segura na nuvem</button>
+        <button type="submit" class="btn btn-primary" id="authSubmitBtn" style="width:100%;">Criar conta segura na
+          nuvem</button>
       </form>
 
-      <div style="display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:8px;margin-top:12px;">
-        <button type="button" class="auth-link-btn" id="forgotPasswordBtn" style="display:none">Esqueci minha senha</button>
-        <button type="button" class="auth-link-btn" id="switchLocalModeBtn">Continuar sem conta (apenas neste dispositivo)</button>
+      <div
+        style="display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:8px;margin-top:12px;">
+        <button type="button" class="auth-link-btn" id="forgotPasswordBtn" style="display:none">Esqueci minha
+          senha</button>
+        <button type="button" class="auth-link-btn" id="switchLocalModeBtn">Continuar sem conta (apenas neste
+          dispositivo)</button>
       </div>
 
       <!-- Formulário rápido caso o usuário escolha modo local no primeiro acesso -->
-      <div id="localFallbackBox" style="display:none;margin-top:14px;padding-top:14px;border-top:1px dashed var(--border);">
+      <div id="localFallbackBox"
+        style="display:none;margin-top:14px;padding-top:14px;border-top:1px dashed var(--border);">
         <form id="welcomeLocalForm">
           <div class="form-group">
             <label class="form-label" for="welcomeLocalNameInput">Seu nome (modo local)</label>
-            <input type="text" id="welcomeLocalNameInput" class="form-input" placeholder="Ex.: Mateus..." maxlength="40" required />
+            <input type="text" id="welcomeLocalNameInput" class="form-input" placeholder="Ex.: Mateus..." maxlength="40"
+              required />
           </div>
           <button type="submit" class="btn btn-secondary" style="width:100%;">Começar no modo local</button>
         </form>
@@ -439,7 +545,11 @@
       <div class="modal-header">
         <h2 class="modal-title" id="profileModalTitle">Perfil & Configurações</h2>
         <button class="icon-btn" id="closeProfileModalBtn" type="button" aria-label="Fechar">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+            stroke-linejoin="round">
+            <line x1="18" y1="6" x2="6" y2="18" />
+            <line x1="6" y1="6" x2="18" y2="18" />
+          </svg>
         </button>
       </div>
 
@@ -460,7 +570,8 @@
         <label class="form-label">Perfis locais neste dispositivo</label>
         <div class="profile-list" id="profileUsersList"></div>
         <form id="addUserForm" style="display:flex;gap:8px;">
-          <input type="text" id="newUserNameInput" class="form-input" style="flex:1" placeholder="Adicionar outra pessoa..." maxlength="40" />
+          <input type="text" id="newUserNameInput" class="form-input" style="flex:1"
+            placeholder="Adicionar outra pessoa..." maxlength="40" />
           <button class="btn btn-secondary btn-sm" type="submit">Criar perfil</button>
         </form>
       </div>
@@ -472,7 +583,8 @@
         <label class="form-label">Seus objetivos espirituais (1 estrela por prática/dia)</label>
         <div id="settingsPracticesList"></div>
         <div style="display:flex;gap:8px;margin-top:8px;">
-          <input type="text" id="newPracticeNameInput" class="form-input" style="flex:1" placeholder="Novo objetivo (opcional)..." maxlength="45" />
+          <input type="text" id="newPracticeNameInput" class="form-input" style="flex:1"
+            placeholder="Novo objetivo (opcional)..." maxlength="45" />
           <button class="btn btn-secondary btn-sm" id="addPracticeBtn" type="button">Adicionar</button>
         </div>
       </div>
@@ -509,4 +621,5 @@
   <script defer src="./js/charts.js"></script>
   <script defer src="./js/app.js"></script>
 </body>
+
 </html>
